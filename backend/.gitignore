@@ -1,0 +1,54 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Build
+target/
+build/
+*.jar
+*.war
+*.ear
+.gradle/
+
+# Maven
+.m2/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.temp/
+
+# Node (if frontend is included)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Database
+*.sql.bak
+data/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Secrets
+secrets/
+.secrets/
+*.key
+*.pem
+
