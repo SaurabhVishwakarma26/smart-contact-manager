@@ -15,8 +15,8 @@ The User Service handles all authentication-related operations including user re
 ## 🚀 Quick Setup
 
 ### Prerequisites
-- Java 17+
-- Maven 3.8+
+- Java 21+
+- Maven 3.9+
 - PostgreSQL 15 (running via docker-compose)
 
 ### Build Service

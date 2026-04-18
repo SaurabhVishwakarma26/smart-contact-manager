@@ -29,9 +29,8 @@
 
 ## 🚀 Quick Start 
 
-### Prerequisites
-- Java 17+
-- Maven 3.8+
+- Java 21+
+- Maven 3.9+
 - Docker & Docker Compose
 - Git
 
@@ -137,7 +136,7 @@ export JWT_EXPIRY="900000"
 ## 🛠️ Technology Stack
 
 ```
-Backend:         Java 17 + Spring Boot 3.2
+Backend:         Java 21 + Spring Boot 3.5.x
 API:             REST (JSON) + Swagger/OpenAPI
 Authentication:  JWT + Spring Security + bcrypt
 Database:        PostgreSQL 15
