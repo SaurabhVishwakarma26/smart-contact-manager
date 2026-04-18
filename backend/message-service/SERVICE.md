@@ -15,8 +15,8 @@ The Message Service handles bulk messaging operations through multiple channels 
 ## 🚀 Quick Setup
 
 ### Prerequisites
-- Java 17+
-- Maven 3.8+
+- Java 21+
+- Maven 3.9+
 - PostgreSQL 15 (running via docker-compose)
 - User Service running on 8001
 - Twilio Account (for SMS/WhatsApp)

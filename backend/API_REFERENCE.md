@@ -854,6 +854,8 @@ Content-Type: application/json
 
 **Documentation Last Updated:** April 18, 2026  
 **API Version:** 1.0.0
+ 
+**Stack:** Java 21+, Spring Boot 3.5.x, Maven 3.9+
 
 For more information, see **README.md**
 

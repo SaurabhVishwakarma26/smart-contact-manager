@@ -15,8 +15,8 @@ The API Gateway is the single entry point for all client requests. It routes req
 ## 🚀 Quick Setup
 
 ### Prerequisites
-- Java 17+
-- Maven 3.8+
+- Java 21+
+- Maven 3.9+
 - All 6 microservices running (8001-8006)
 
 ### Build Service
