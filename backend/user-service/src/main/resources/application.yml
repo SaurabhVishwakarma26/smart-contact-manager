@@ -3,9 +3,9 @@ spring:
     name: user-service
 
   datasource:
-    url: jdbc:postgresql://${DATABASE_HOST:localhost}:${DATABASE_PORT:5432}/scm_user_db
-    username: ${DATABASE_USERNAME:postgres}
-    password: ${DATABASE_PASSWORD:postgres}
+    url: jdbc:postgresql://localhost:5432/scm_user_db
+    username: postgres
+    password: root
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -17,6 +17,7 @@ spring:
         format_sql: true
     show-sql: false
 
+  # Redis disabled for now
   data:
     redis:
       host: ${REDIS_HOST:localhost}
@@ -25,6 +26,13 @@ spring:
   jackson:
     serialization:
       indent-output: true
+
+  flyway:
+    enabled: false
+
+  health:
+    redis:
+      enabled: false
 
 app:
   jwt:

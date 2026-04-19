@@ -55,7 +55,6 @@ public class User {
     @Column(name = "last_login")
     private LocalDateTime lastLogin;
 
-    @Enumerated(EnumType.STRING)
     public enum UserRole {
         USER, ADMIN, PREMIUM_USER
     }
